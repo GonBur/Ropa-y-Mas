@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntas Frecuentes | ROPA Y MÁS Perú</title>
+  <meta name="description" content="Resuelve tus dudas sobre cómo comprar por WhatsApp, tallas, envíos a todo el Perú y cambios en ROPA Y MÁS.">
+  <meta name="keywords" content="tienda de ropa online en Perú, ropa de mujer, ropa de hombre, moda femenina, moda masculina, Ropa y Más">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ropaymas.pe/preguntas-frecuentes.html">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Preguntas Frecuentes | ROPA Y MÁS Perú">
+  <meta property="og:description" content="Resuelve tus dudas sobre cómo comprar por WhatsApp, tallas, envíos a todo el Perú y cambios en ROPA Y MÁS.">
+  <meta property="og:site_name" content="ROPA Y MÁS">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <div id="shared-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="index.html">Inicio</a> <span>/</span> <span>Preguntas Frecuentes</span></nav>
+        <span class="eyebrow">Centro de Ayuda</span>
+        <h1 class="section-title">Preguntas Frecuentes</h1>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container" style="max-width:860px;">
+        <div class="faq-item open">
+          <button type="button" class="faq-question">¿Cómo realizo una compra en ROPA Y MÁS? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-answer">Selecciona tus prendas favoritas indicando talla, color y cantidad. Puedes pedir directamente desde la ficha del producto o agregar varias prendas al carrito y presionar "FINALIZAR COMPRA POR WHATSAPP". Un asesor confirmará el stock y coordinará contigo el envío.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">¿Hacen envíos a todo el Perú? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-answer">Sí, realizamos envíos a Lima Metropolitana y a todas las provincias del Perú mediante agencias de transporte y couriers confiables. El costo y tiempo estimado se confirman por WhatsApp según tu ciudad.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">¿Cómo sé qué talla elegir? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-answer">Cada producto cuenta con acceso directo a nuestra <a href="guia-de-tallas.html" style="text-decoration:underline;">Guía de Tallas</a>. Además, puedes escribirnos al +51 977 555 420 con tus medidas referenciales y te recomendaremos la talla ideal.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">¿Puedo cambiar una prenda si no me queda la talla? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-answer">Sí, aceptamos cambios de talla dentro de los plazos establecidos siempre que la prenda se encuentre sin uso, con sus etiquetas originales y en perfecto estado. Revisa los detalles en nuestra sección de <a href="cambios-y-devoluciones.html" style="text-decoration:underline;">Cambios y Devoluciones</a>.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="shared-footer"></div>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/whatsapp.js"></script>
+  <script src="assets/js/favorites.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      injectSharedChrome('');
+      initGlobalInteractions();
+      
+      document.querySelectorAll('.faq-question').forEach(btn => {
+        btn.addEventListener('click', () => {
+          btn.parentElement.classList.toggle('open');
+        });
+      });
+
+    });
+  </script>
+</body>
+</html>

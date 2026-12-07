@@ -1,0 +1,108 @@
+/* ==========================================================================
+   ROPA Y MÁS — Reglas Responsive Mobile-First
+   Puntos de ruptura: 1200px, 1024px, 768px, 480px
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .main-nav {
+    gap: 1rem;
+  }
+  .main-nav a {
+    font-size: 0.74rem;
+  }
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .main-nav {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .categories-grid,
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+  .filters-sidebar {
+    position: static;
+  }
+  .pdp-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 68px;
+  }
+  .section-padding {
+    padding: 3.25rem 0;
+  }
+  .hero-editorial {
+    min-height: 76vh;
+  }
+  .hero-split-bg {
+    grid-template-columns: 1fr;
+  }
+  .hero-split-bg img:nth-child(2) {
+    display: none;
+  }
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  .collections-showcase,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .pdp-gallery {
+    grid-template-columns: 1fr;
+  }
+  .pdp-thumbs {
+    flex-direction: row;
+    order: 2;
+  }
+  .pdp-thumb {
+    width: 72px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+  .categories-grid,
+  .benefits-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-card__actions {
+    grid-template-columns: 1fr;
+  }
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 1rem;
+    right: 1rem;
+  }
+}

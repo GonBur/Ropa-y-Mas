@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de Producto | ROPA Y MÁS Perú</title>
+  <meta name="description" content="Consulta tallas, colores, galería de imágenes y realiza tu pedido directo por WhatsApp en ROPA Y MÁS.">
+  <meta name="keywords" content="tienda de ropa online en Perú, ropa de mujer, ropa de hombre, moda femenina, moda masculina, comprar ropa online, tendencias de moda, Ropa y Más">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ropaymas.pe/producto.html">
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Detalle de Producto | ROPA Y MÁS Perú">
+  <meta property="og:description" content="Consulta tallas, colores, galería de imágenes y realiza tu pedido directo por WhatsApp en ROPA Y MÁS.">
+  <meta property="og:site_name" content="ROPA Y MÁS">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85">
+
+  <!-- Tipografías Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Estilos Propios -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Schema.org Organización -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "ROPA Y MÁS",
+    "description": "Tienda online de moda, ropa y accesorios para mujeres y hombres en Perú.",
+    "telephone": "+51977555420",
+    "areaServed": "PE",
+    "priceRange": "$$"
+  }
+  </script>
+  <script type="application/ld+json" id="productSchemaLd">{}</script>
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main>
+    <section style="padding: 2rem 0 4.5rem;">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a> <span>/</span>
+          <a href="productos.html">Catálogo</a> <span>/</span>
+          <span id="pdpBreadcrumbName">Detalle de producto</span>
+        </nav>
+
+        <div id="productDetailContainer"></div>
+
+        <!-- Productos Relacionados -->
+        <section style="margin-top: 4.5rem; padding-top: 3rem; border-top: 1px solid var(--color-border);" aria-labelledby="relatedTitle">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">Combina tu Estilo</span>
+              <h2 class="section-title" id="relatedTitle">Productos Relacionados</h2>
+            </div>
+          </div>
+          <div class="products-grid" id="relatedProductsGrid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Guía de Tallas -->
+  <div class="modal-backdrop" id="sizeGuideModal" role="dialog" aria-modal="true" aria-labelledby="sizeModalTitle">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+        <h2 id="sizeModalTitle" style="font-family:var(--font-serif); font-size:1.75rem;">Guía de Tallas Referencial</h2>
+        <button type="button" id="closeSizeGuideModalBtn" class="icon-btn" aria-label="Cerrar guía de tallas">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--color-text-muted);">Medidas corporales aproximadas en centímetros (cm). Si tienes dudas entre dos tallas, escríbenos por WhatsApp para asesorarte.</p>
+      <table class="editorial-table">
+        <thead>
+          <tr><th>Talla</th><th>Pecho / Busto (cm)</th><th>Cintura (cm)</th><th>Cadera (cm)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>XS</strong></td><td>80 - 84</td><td>62 - 66</td><td>88 - 92</td></tr>
+          <tr><td><strong>S</strong></td><td>85 - 90</td><td>67 - 72</td><td>93 - 98</td></tr>
+          <tr><td><strong>M</strong></td><td>91 - 96</td><td>73 - 78</td><td>99 - 104</td></tr>
+          <tr><td><strong>L</strong></td><td>97 - 103</td><td>79 - 85</td><td>105 - 111</td></tr>
+          <tr><td><strong>XL</strong></td><td>104 - 110</td><td>86 - 92</td><td>112 - 118</td></tr>
+        </tbody>
+      </table>
+      <a href="guia-de-tallas.html" class="btn btn-outline btn-sm">Ver guía completa de tallas</a>
+    </div>
+  </div>
+
+  <div id="shared-footer"></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/whatsapp.js"></script>
+  <script src="assets/js/favorites.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      injectSharedChrome('');
+      initGlobalInteractions();
+      initProductDetailPage();
+
+    });
+  </script>
+</body>
+</html>

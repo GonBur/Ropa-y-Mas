@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ofertas Especiales | ROPA Y MÁS — Descuentos en Moda Mujer y Hombre</title>
+  <meta name="description" content="Aprovecha precios especiales en prendas seleccionadas para mujer y hombre en ROPA Y MÁS Perú.">
+  <meta name="keywords" content="tienda de ropa online en Perú, ropa de mujer, ropa de hombre, moda femenina, moda masculina, comprar ropa online, tendencias de moda, Ropa y Más">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ropaymas.pe/ofertas.html">
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ofertas Especiales | ROPA Y MÁS — Descuentos en Moda Mujer y Hombre">
+  <meta property="og:description" content="Aprovecha precios especiales en prendas seleccionadas para mujer y hombre en ROPA Y MÁS Perú.">
+  <meta property="og:site_name" content="ROPA Y MÁS">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85">
+
+  <!-- Tipografías Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Estilos Propios -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Schema.org Organización -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "ROPA Y MÁS",
+    "description": "Tienda online de moda, ropa y accesorios para mujeres y hombres en Perú.",
+    "telephone": "+51977555420",
+    "areaServed": "PE",
+    "priceRange": "$$"
+  }
+  </script>
+  
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a> <span>/</span> <span>Ofertas Especiales</span>
+        </nav>
+        <span class="eyebrow">Precios Especiales</span>
+        <h1 class="section-title">Ofertas Especiales</h1>
+        <p class="section-subtitle">Prendas seleccionadas con descuentos vigentes en soles peruanos.</p>
+        
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container catalog-layout">
+        <!-- Barra Lateral de Filtros -->
+        <aside class="filters-sidebar" aria-label="Filtros de productos">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <h2 style="font-family:var(--font-serif); font-size:1.45rem;">Filtrar por</h2>
+            <button type="button" id="resetFiltersBtn" style="font-size:0.78rem; text-decoration:underline; color:var(--color-text-muted);">Limpiar</button>
+          </div>
+
+          <div class="filter-group">
+            <h3>Buscar prenda</h3>
+            <input type="search" id="filterSearch" class="filter-input" placeholder="Nombre o categoría...">
+          </div>
+
+          <div class="filter-group">
+            <h3>Departamento</h3>
+            <select id="filterDepartment" class="filter-select" aria-label="Filtrar por departamento">
+              <option value="all">Mujer y Hombre</option>
+              <option value="mujer">Moda Mujer</option>
+              <option value="hombre">Moda Hombre</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <h3>Categoría</h3>
+            <select id="filterCategory" class="filter-select" aria-label="Filtrar por categoría"></select>
+          </div>
+
+          <div class="filter-group">
+            <h3>Precio máximo: <span id="filterPriceLabel" style="color:var(--color-gold-hover);">S/ 300.00</span></h3>
+            <input type="range" id="filterMaxPrice" min="40" max="300" step="5" value="300" style="width:100%; accent-color:var(--color-black);">
+          </div>
+
+          <div class="filter-group">
+            <h3>Talla</h3>
+            <div class="size-pills">
+              <button type="button" class="size-pill active" data-filter-size="all">Todas</button>
+              <button type="button" class="size-pill" data-filter-size="XS">XS</button>
+              <button type="button" class="size-pill" data-filter-size="S">S</button>
+              <button type="button" class="size-pill" data-filter-size="M">M</button>
+              <button type="button" class="size-pill" data-filter-size="L">L</button>
+              <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+              <button type="button" class="size-pill" data-filter-size="28">28</button>
+              <button type="button" class="size-pill" data-filter-size="30">30</button>
+              <button type="button" class="size-pill" data-filter-size="32">32</button>
+              <button type="button" class="size-pill" data-filter-size="34">34</button>
+              <button type="button" class="size-pill" data-filter-size="Única">Única</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>Color</h3>
+            <select id="filterColor" class="filter-select" aria-label="Filtrar por color">
+              <option value="all">Todos los colores</option>
+              <option value="Negro">Negro</option>
+              <option value="Blanco Marfil">Blanco Marfil</option>
+              <option value="Beige">Beige</option>
+              <option value="Champagne">Champagne</option>
+              <option value="Azul Marino">Azul Marino</option>
+              <option value="Verde Oliva">Verde Oliva</option>
+              <option value="Camel">Camel</option>
+              <option value="Denim Azul">Denim Azul</option>
+              <option value="Terracota">Terracota</option>
+              <option value="Celeste">Celeste</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <h3>Estado</h3>
+            <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.86rem; margin-bottom:0.45rem; cursor:pointer;">
+              <input type="checkbox" id="filterInStock"> Disponible en stock
+            </label>
+            <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.86rem; margin-bottom:0.45rem; cursor:pointer;">
+              <input type="checkbox" id="filterOnlyNew"> Nuevos ingresos
+            </label>
+            <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.86rem; cursor:pointer;">
+              <input type="checkbox" id="filterOnlyOffers"> En oferta
+            </label>
+          </div>
+        </aside>
+
+        <!-- Resultados del Catálogo -->
+        <div>
+          <div class="catalog-toolbar">
+            <p id="catalogResultsCount" style="font-size:0.88rem; font-weight:600;">Cargando prendas...</p>
+            <div style="display:flex; align-items:center; gap:0.5rem;">
+              <label for="catalogSort" style="font-size:0.84rem; color:var(--color-text-muted);">Ordenar por:</label>
+              <select id="catalogSort" class="filter-select" style="width:auto;">
+                <option value="featured">Destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="newest">Más recientes</option>
+                <option value="bestseller">Más vendidos</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid" id="catalogProductsGrid" style="grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/whatsapp.js"></script>
+  <script src="assets/js/favorites.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      injectSharedChrome('ofertas');
+      initGlobalInteractions();
+      initCatalogPage({ defaultOnlyOffers: true });
+
+    });
+  </script>
+</body>
+</html>
